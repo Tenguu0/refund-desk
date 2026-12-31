@@ -1,0 +1,17 @@
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/01-title.png'
+duration 9
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/02-demo.png'
+duration 20
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/03-job.png'
+duration 20
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/04-hard.png'
+duration 20
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/05-gates.png'
+duration 20
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/06-sweep.png'
+duration 18
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/07-futureagi.png'
+duration 20
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/08-close.png'
+duration 16
+file '/home/hatch/workspace/hackathons/future-agi-hacks/demo/work/08-close.png'

@@ -1,0 +1,8 @@
+file 'seg-01-title.mp4'
+file 'seg-02-demo.mp4'
+file 'seg-03-job.mp4'
+file 'seg-04-hard.mp4'
+file 'seg-05-gates.mp4'
+file 'seg-06-sweep.mp4'
+file 'seg-07-futureagi.mp4'
+file 'seg-08-close.mp4'
